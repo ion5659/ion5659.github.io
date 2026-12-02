@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>gv钙片汁源_高清原创视频平台_gv钙片汁源官方网站</title>
+<meta name="description" content="gv钙片汁源官方网站，专注高清原创视频内容与创作者社区，提供精品视频、深度解析与企业动态，打造值得信赖的视频品牌平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23151618'/%3E%3Cpath d='M22 18 L48 32 L22 46 Z' fill='%23ff5a3c'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0f1113;
+  --bg2:#16181c;
+  --panel:#1c1f24;
+  --line:#2b2f36;
+  --ink:#eceef1;
+  --muted:#9aa1ad;
+  --accent:#ff5a3c;
+  --accent2:#ffd166;
+  --radius:16px;
+  --headH:104px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0 0 .5em;line-height:1.3;font-weight:700}
+h1{font-size:clamp(1.9rem,4.4vw,3.3rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.08rem,1.7vw,1.28rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+section[id]{scroll-margin-top:calc(var(--headH) + 16px)}
+
+/* 吸顶公告 + 页头 */
+.stick-top{
+  position:sticky;top:0;z-index:60;
+  background:rgba(15,17,19,.92);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.notice{
+  background:linear-gradient(90deg,#ff5a3c,#ff8a3c 55%,#ffd166);
+  color:#1a1206;
+  font-size:.82rem;
+  font-weight:600;
+}
+.notice .wrap{display:flex;align-items:center;gap:.6rem;padding:.5rem 0;overflow:hidden}
+.notice .dot{flex:0 0 auto;width:.5rem;height:.5rem;border-radius:50%;background:#1a1206;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.notice .txt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice b{text-decoration:underline}
+header.site{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.65rem;font-weight:800;font-size:1.05rem;letter-spacing:.01em}
+.brand .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,#ff5a3c,#ffd166);
+  display:grid;place-items:center;color:#141414;font-size:1rem;
+}
+.brand small{display:block;font-weight:500;font-size:.68rem;color:var(--muted);letter-spacing:.14em}
+nav.main ul{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0;font-size:.92rem;color:var(--muted)}
+nav.main a:hover{color:var(--ink)}
+.head-tools{display:flex;align-items:center;gap:.6rem}
+.search{position:relative}
+.search input{
+  width:210px;padding:.5rem .8rem .5rem 2rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:.85rem;outline:none;
+}
+.search input:focus{border-color:var(--accent)}
+.search svg{position:absolute;left:.65rem;top:50%;transform:translateY(-50%);width:15px;height:15px;opacity:.6}
+.search-fb{
+  position:absolute;top:calc(100% + 8px);left:0;right:0;
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  font-size:.8rem;padding:.55rem .75rem;color:var(--muted);display:none;z-index:70;
+}
+.search-fb.on{display:block}
+.burger{
+  display:none;background:var(--panel);border:1px solid var(--line);color:var(--ink);
+  width:40px;height:40px;border-radius:10px;font-size:1.1rem;cursor:pointer;
+}
+.mnav{display:none;border-top:1px solid var(--line)}
+.mnav.open{display:block}
+.mnav ul{list-style:none;margin:0;padding:.6rem 0;display:grid;gap:.2rem}
+.mnav a{display:block;padding:.5rem .2rem;font-size:.95rem;color:var(--muted)}
+.mnav a:hover{color:var(--ink)}
+
+/* 首屏 4:6 */
+.hero{padding:3.4rem 0 3rem;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 45%;height:520px;
+  background:radial-gradient(circle,rgba(255,90,60,.16),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:4fr 6fr;gap:2.6rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.74rem;letter-spacing:.18em;
+  color:var(--accent2);text-transform:uppercase;font-weight:700;margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--accent2)}
+.hero p.lead{font-size:1.02rem;color:var(--muted);max-width:46ch}
+.hero .desc{font-size:.92rem;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin:1.5rem 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:.75rem .85rem}
+.stat b{display:block;font-size:1.28rem;color:var(--accent2);line-height:1.2}
+.stat span{font-size:.74rem;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.66rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:.2s;font-family:inherit;
+}
+.btn.primary{background:var(--accent);color:#160800}
+.btn.primary:hover{background:#ff7156;transform:translateY(-1px)}
+.btn.ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+.hero-art{
+  border-radius:22px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 30px 70px -40px rgba(0,0,0,.95);position:relative;aspect-ratio:16/10;background:var(--panel);
+}
+.hero-art img{width:100%;height:100%;object-fit:cover}
+.hero-art .badge{
+  position:absolute;left:14px;top:14px;background:rgba(10,11,13,.78);
+  border:1px solid var(--line);border-radius:999px;font-size:.72rem;padding:.3rem .7rem;color:var(--accent2);
+}
+
+/* 通用 section */
+.sec{padding:3.2rem 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.sec-head p{margin:0;color:var(--muted);font-size:.88rem;max-width:56ch}
+.tagline{font-size:.74rem;letter-spacing:.16em;color:var(--accent);font-weight:700;text-transform:uppercase}
+
+/* 视频列表布局 */
+.focus-grid{display:grid;grid-template-columns:6fr 4fr;gap:1.6rem;align-items:start}
+.focus-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.focus-card .cover{aspect-ratio:16/9;position:relative;background:#222}
+.focus-card .cover img{width:100%;height:100%;object-fit:cover}
+.play-btn{
+  position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.18);
+}
+.play-btn span{
+  width:58px;height:58px;border-radius:50%;background:rgba(255,90,60,.92);
+  display:grid;place-items:center;color:#160800;font-size:1.2rem;font-weight:800;
+}
+.focus-card .body{padding:1.1rem 1.2rem 1.3rem}
+.meta{font-size:.76rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.65rem}
+.chip{
+  display:inline-block;font-size:.72rem;padding:.16rem .55rem;border-radius:999px;
+  background:rgba(255,90,60,.12);color:var(--accent);border:1px solid rgba(255,90,60,.28);
+}
+.acts{display:flex;gap:.5rem;margin-top:.85rem;flex-wrap:wrap}
+.act{
+  font-size:.78rem;padding:.34rem .7rem;border-radius:999px;cursor:pointer;
+  background:var(--panel2,#20242a);border:1px solid var(--line);color:var(--muted);font-family:inherit;
+  transition:.18s;
+}
+.act:hover{color:var(--ink);border-color:#3b4149}
+.act.on{color:var(--accent);border-color:rgba(255,90,60,.5);background:rgba(255,90,60,.1)}
+.vlist{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.vlist li{
+  background:var(--bg2);border:1px solid var(--line);border-radius:13px;padding:.8rem .95rem;
+  transition:.2s;
+}
+.vlist li:hover{border-color:rgba(255,90,60,.42);transform:translateX(3px)}
+.vlist h4{margin:0 0 .2rem;font-size:.96rem}
+.vlist p{margin:0 0 .4rem;font-size:.81rem;color:var(--muted)}
+.vlist .meta{font-size:.72rem}
+.num{color:var(--accent2);font-weight:800;margin-right:.4rem}
+
+/* 专题 */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+.topic{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;display:flex;flex-direction:column}
+.topic .state{font-size:.7rem;color:var(--accent2);letter-spacing:.1em;margin-bottom:.5rem}
+.topic ul{list-style:none;padding:0;margin:.7rem 0 0;font-size:.82rem;color:var(--muted);display:grid;gap:.35rem}
+.topic ul li::before{content:"›";color:var(--accent);margin-right:.4rem}
+.topic img{border-radius:11px;margin-top:.9rem;aspect-ratio:16/9;object-fit:cover;width:100%}
+
+/* 作者双列 */
+.authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
+.author{display:flex;gap:.9rem;background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem}
+.avatar{
+  width:56px;height:56px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  font-weight:800;font-size:1.1rem;color:#141414;
+}
+.author h4{margin:0 0 .18rem;font-size:1rem}
+.author .field{font-size:.76rem;color:var(--accent2);margin-bottom:.35rem}
+.author p{font-size:.81rem;color:var(--muted);margin:0 0 .45rem}
+.author .nums{font-size:.72rem;color:var(--muted);display:flex;gap:.8rem}
+
+/* 评论 双列 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.comment{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;padding:.95rem 1.05rem}
+.comment p{margin:0 0 .5rem;font-size:.86rem}
+.comment .who{font-size:.74rem;color:var(--muted)}
+.comment .who b{color:var(--ink)}
+
+/* 榜单 */
+.rank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.rank-card{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.rank-card h3{font-size:.98rem;color:var(--accent2);margin-bottom:.7rem}
+.rank-card ol{list-style:none;counter-reset:r;padding:0;margin:0;display:grid;gap:.5rem;font-size:.84rem}
+.rank-card ol li{counter-increment:r;display:flex;gap:.6rem;align-items:baseline}
+.rank-card ol li::before{content:counter(r);font-weight:800;color:var(--accent);min-width:1.1em}
+.rank-card ol li span{margin-left:auto;color:var(--muted);font-size:.74rem;white-space:nowrap}
+
+/* 解析 */
+.analyze{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem}
+.analyze article{background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem}
+.analyze h3{color:var(--accent2)}
+.analyze p{font-size:.9rem;color:var(--muted)}
+.analyze p:last-child{margin-bottom:0}
+
+/* 动态 & 合作 & FAQ */
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;align-items:start}
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.timeline li{position:relative;padding-left:1.3rem;border-left:1px dashed var(--line)}
+.timeline li::before{content:"";position:absolute;left:-5px;top:.55rem;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.timeline time{font-size:.72rem;color:var(--accent2);letter-spacing:.08em}
+.timeline h4{margin:.15rem 0 .2rem;font-size:.94rem}
+.timeline p{font-size:.8rem;color:var(--muted);margin:0}
+.partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+.partner{
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:.85rem .95rem;
+  font-size:.86rem;display:flex;align-items:center;gap:.6rem;
+}
+.partner i{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-style:normal;font-size:.72rem;font-weight:800;color:#141414}
+details.faq{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;margin-bottom:.6rem}
+details.faq summary{cursor:pointer;font-size:.9rem;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";color:var(--accent);font-weight:800}
+details.faq[open] summary::after{content:"−"}
+details.faq p{margin:.7rem 0 0;font-size:.83rem;color:var(--muted)}
+
+/* 灵感工具 */
+.inspire{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.inspire div{background:linear-gradient(160deg,#1f2227,#171a1e);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.inspire h4{font-size:.94rem;color:var(--accent2);margin-bottom:.4rem}
+.inspire p{font-size:.82rem;color:var(--muted);margin:0}
+
+/* 页脚 */
+footer{padding:2.8rem 0 2rem;background:#0b0c0e}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem}
+.foot-grid h4{font-size:.86rem;letter-spacing:.1em;color:var(--muted);margin-bottom:.8rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.83rem;color:var(--muted)}
+.foot-grid ul a:hover{color:var(--accent)}
+.foot-bottom{margin-top:2rem;padding-top:1.2rem;border-top:1px solid var(--line);font-size:.76rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between}
+
+/* 弹窗 & toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(4,5,6,.72);z-index:120;display:none;
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.on{display:flex}
+.modal{
+  background:var(--bg2);border:1px solid var(--line);border-radius:18px;
+  width:min(520px,100%);padding:1.4rem 1.5rem;max-height:86vh;overflow:auto;position:relative;
+}
+.modal h3{margin-bottom:.7rem}
+.modal p{font-size:.86rem;color:var(--muted)}
+.modal .close{position:absolute;right:.85rem;top:.7rem;background:none;border:0;color:var(--muted);font-size:1.3rem;cursor:pointer}
+.modal textarea{
+  width:100%;min-height:96px;border-radius:11px;border:1px solid var(--line);
+  background:var(--panel);color:var(--ink);padding:.7rem;font-family:inherit;font-size:.85rem;resize:vertical;
+}
+.modal input[type=text]{
+  width:100%;border-radius:11px;border:1px solid var(--line);background:var(--panel);
+  color:var(--ink);padding:.6rem .8rem;font-family:inherit;font-size:.85rem;
+}
+.modal label{font-size:.78rem;color:var(--muted);display:block;margin:.7rem 0 .3rem}
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--accent);color:#160800;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.85rem;font-weight:700;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  background:var(--accent);color:#160800;border:0;font-size:1rem;cursor:pointer;
+  display:none;place-items:center;z-index:90;font-weight:800;
+}
+#toTop.on{display:grid}
+
+@media (max-width:960px){
+  .hero-grid,.focus-grid,.analyze,.split{grid-template-columns:1fr}
+  .topic-grid,.rank-grid,.inspire{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:720px){
+  nav.main{display:none}
+  .burger{display:grid;place-items:center}
+  .search input{width:150px}
+  .topic-grid,.rank-grid,.authors,.comments,.inspire,.partners,.foot-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .hero{padding:2.2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="stick-top">
+  <div class="notice">
+    <div class="wrap">
+      <span class="dot"></span>
+      <span class="txt"><b>官方发布</b>：12 月「钙片汁源·百味影像企划」新增 18 支高清原创短片，创作者招募与投票通道同步开启。</span>
+    </div>
+  </div>
+  <header class="site wrap">
+    <div class="brand">
+      <span class="mark">▶</span>
+      <span>gv钙片汁源<small>GUAN VIDEO · 官方网站</small></span>
+    </div>
+    <nav class="main" aria-label="主导航">
+      <ul>
+        <li><a href="#hero">首页</a></li>
+        <li><a href="#videos">精品内容</a></li>
+        <li><a href="#topics">专题企划</a></li>
+        <li><a href="#authors">创作者</a></li>
+        <li><a href="#analyze">品牌解析</a></li>
+        <li><a href="#faq">帮助</a></li>
+      </ul>
+    </nav>
+    <div class="head-tools">
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+        <input id="searchInput" type="search" placeholder="搜索视频 / 创作者" aria-label="站内搜索">
+        <div class="search-fb" id="searchFb"></div>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    </div>
+  </header>
+  <div class="mnav" id="mnav">
+    <ul>
+      <li><a href="#hero">首页</a></li>
+      <li><a href="#videos">精品内容</a></li>
+      <li><a href="#topics">专题企划</a></li>
+      <li><a href="#authors">创作者</a></li>
+      <li><a href="#analyze">品牌解析</a></li>
+      <li><a href="#faq">帮助</a></li>
+      <li><a href="#contact">投稿与联系</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- 首屏 -->
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">原创 · 高清 · 专业视频品牌</span>
+      <h1>gv钙片汁源</h1>
+      <p class="lead">作为专注影像内容的视频品牌官方网站，我们把真实生活拍成值得反复观看的片子，让创作者与企业在这里共建高品质内容生态。</p>
+      <p class="desc">gv钙片汁源以原创短片、深度解析与人物访谈为核心，坚持正版高清与匠心制作，覆盖日常记录、经验分享、城市探索与创作幕后等多元题材，为每一位观众提供值得信赖的精品内容。</p>
+      <div class="stats">
+        <div class="stat"><b data-count="1820">0</b><span>原创高清作品</span></div>
+        <div class="stat"><b data-count="326">0</b><span>签约创作者</span></div>
+        <div class="stat"><b data-count="98">0</b><span>口碑满意度（%）</span></div>
+      </div>
+      <div class="cta">
+        <a href="#videos" class="btn primary">进入精品内容</a>
+        <a href="#authors" class="btn ghost">认识创作者</a>
+        <button class="btn ghost" data-open="submit">我要投稿</button>
+      </div>
+    </div>
+    <figure class="hero-art">
+      <span class="badge">本周主视觉 · 百味影像企划</span>
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23151a20'/%3E%3Cstop offset='1' stop-color='%23312b2a'/%3E%3C/linearGradient%3E%3ClinearGradient id='g2' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff5a3c'/%3E%3Cstop offset='1' stop-color='%23ffd166'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23g1)'/%3E%3Ccircle cx='620' cy='140' r='190' fill='%23ff8a3c' opacity='.16'/%3E%3Ccircle cx='620' cy='140' r='118' fill='url(%23g2)' opacity='.85'/%3E%3Cpath d='M0 500 L0 380 Q200 300 400 372 T800 330 L800 500 Z' fill='%231c2026'/%3E%3Cpath d='M0 500 L0 430 Q220 370 430 428 T800 400 L800 500 Z' fill='%23272c33'/%3E%3Crect x='70' y='96' width='250' height='12' rx='6' fill='%23eceef1' opacity='.9'/%3E%3Crect x='70' y='128' width='170' height='10' rx='5' fill='%23eceef1' opacity='.45'/%3E%3Crect x='70' y='158' width='210' height='10' rx='5' fill='%23eceef1' opacity='.28'/%3E%3Cg fill='%23ffd166'%3E%3Ccircle cx='120' cy='250' r='9'/%3E%3Ccircle cx='160' cy='250' r='9' opacity='.6'/%3E%3Ccircle cx='200' cy='250' r='9' opacity='.3'/%3E%3C/g%3E%3Cg fill='%23ff5a3c'%3E%3Crect x='560' y='330' width='150' height='9' rx='4.5'/%3E%3Crect x='560' y='352' width='110' height='9' rx='4.5' opacity='.6'/%3E%3C/g%3E%3C/svg%3E" alt="gv钙片汁源官网首屏主视觉：深色空间中暖色圆形与影像剪影构成的原创品牌画面" width="800" height="500">
+    </figure>
+  </div>
+</section>
+
+<!-- 精品视频内容 -->
+<section class="sec" id="videos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="tagline">Featured Videos</span>
+        <h2>gv钙片汁源精品内容：真实与专业并重</h2>
+      </div>
+      <p>每一条视频都由平台创作者原创拍摄与剪辑，坚持高清正版，围绕日常记录、经验分享与城市探索展开。</p>
+    </div>
+
+    <div class="focus-grid">
+      <article class="focus-card">
+        <div class="cover">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='c1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23202a35'/%3E%3Cstop offset='1' stop-color='%23403330'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23c1)'/%3E%3Cg opacity='.9'%3E%3Cpath d='M120 340 L260 190 L400 340 Z' fill='%23ff5a3c' opacity='.55'/%3E%3Cpath d='M300 340 L440 210 L580 340 Z' fill='%23ffd166' opacity='.5'/%3E%3Cpath d='M480 340 L620 230 L760 340 Z' fill='%23eceef1' opacity='.22'/%3E%3C/g%3E%3Ccircle cx='640' cy='110' r='56' fill='%23ffd166' opacity='.8'/%3E%3Crect x='90' y='70' width='200' height='10' rx='5' fill='%23eceef1' opacity='.7'/%3E%3Crect x='90' y='96' width='130' height='8' rx='4' fill='%23eceef1' opacity='.35'/%3E%3C/svg%3E" alt="重点视频《一碗钙片汁源的清晨》封面：三角山形与暖色太阳构成的清晨街景插画" width="800" height="450">
+          <div class="play-btn"><span>▶</span></div>
+        </div>
+        <div class="body">
+          <span class="chip">日常记录</span>
+          <h3>一碗钙片汁源的清晨：从备料到出锅的 6 小时</h3>
+          <p style="font-size:.86rem;color:var(--muted)">跟随创作者走进城市老街区的小院厨房，用一整天记录一份慢火熬煮的家常味道，镜头克制，细节丰富。</p>
+          <div class="meta"><span>作者 · 巷口拾光</span><span>播放 12.8 万</span><span>点赞 6,412</span><span>收藏 2,180</span></div>
+          <div class="acts">
+            <button class="act" data-like>♥ 点赞 <span>6412</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+            <button class="act" data-share>复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <ol class="vlist">
+        <li>
+          <h4><span class="num">01</span>把镜头对准灶台：家庭影像布光三步法</h4>
+          <p>从窗口自然光到一盏补光灯，讲解低成本也能拍出干净画面的实操思路。</p>
+          <div class="meta"><span class="chip">教程干货</span><span>作者 · 光与盐</span><span>播放 9.4 万</span></div>
+          <div class="acts"><button class="act" data-like>♥ 点赞 <span>3108</span></button><button class="act" data-fav>☆ 收藏</button></div>
+        </li>
+        <li>
+          <h4><span class="num">02</span>一条街的十二种声音：城市探索声音采集</h4>
+          <p>带着录音笔走过早市、修车铺与旧书摊，用声音拼出属于这条街的记忆。</p>
+          <div class="meta"><span class="chip">城市探索</span><span>作者 · 拾城</span><span>播放 7.6 万</span></div>
+          <div class="acts"><button class="act" data-like>♥ 点赞 <span>2450</span></button><button class="act" data-fav>☆ 收藏</button></div>
+        </li>
+        <li>
+          <h4><span class="num">03</span>在县城开一家影像工作室，第三年复盘</h4>
+          <p>从接单、报价到团队分工，创作者把三年踩过的坑整理成一份可复用的经验清单。</p>
+          <div class="meta"><span class="chip">经验分享</span><span>作者 · 南屿影像</span><span>播放 6.2 万</span></div>
+          <div class="acts"><button class="act" data-like>♥ 点赞 <span>1980</span></button><button class="act" data-fav>☆ 收藏</button></div>
+        </li>
+        <li>
+          <h4><span class="num">04</span>剪辑台上的取舍：90 分钟素材剪成 4 分钟</h4>
+          <p>完整展示一次粗剪到定剪的思考过程，包括节奏、留白与配乐替换。</p>
+          <div class="meta"><span class="chip">创作幕后</span><span>作者 · 慢剪工坊</span><span>播放 5.1 万</span></div>
+          <div class="acts"><button class="act" data-like>♥ 点赞 <span>1620</span></button><button class="act" data-fav>☆ 收藏</button></div>
+        </li>
+        <li>
+          <h4><span class="num">05</span>旧相册里的家：和父母聊一次他们的二十岁</h4>
+          <p>一次温柔的人物访谈，两代人坐在同一张桌子前，交换各自年轻时的故事。</p>
+          <div class="meta"><span class="chip">人物访谈</span><span>作者 · 灯下客</span><span>播放 4.8 万</span></div>
+          <div class="acts"><button class="act" data-like>♥ 点赞 <span>1406</span></button><button class="act" data-fav>☆ 收藏</button></div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 专题企划 -->
+<section class="sec" id="topics">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="tagline">Series &amp; Projects</span>
+        <h2>专题企划：gv钙片汁源的持续运营企划</h2>
+      </div>
+      <p>平台以季度为单位推出专题，邀请创作者与企业共同参与，用多元视角讲述真实生活。</p>
+    </div>
+    <div class="topic-grid">
+      <article class="topic">
+        <div class="state">● 更新中 · 第 3 期</div>
+        <h3>百味影像企划</h3>
+        <p style="font-size:.84rem;color:var(--muted)">围绕「一口食物背后的故事」，走进家庭厨房、街边小摊与深夜食堂。</p>
+        <ul>
+          <li>老巷卤味：一锅汤的二十年</li>
+          <li>凌晨四点的面案</li>
+          <li>一个人的年夜饭记录</li>
+        </ul>
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23241c18'/%3E%3Ccircle cx='180' cy='180' r='96' fill='%23ff8a3c' opacity='.75'/%3E%3Ccircle cx='180' cy='180' r='62' fill='%23ffd166' opacity='.85'/%3E%3Cpath d='M320 260 Q420 150 520 260 Z' fill='%23eceef1' opacity='.2'/%3E%3Crect x='360' y='90' width='180' height='10' rx='5' fill='%23ff5a3c' opacity='.7'/%3E%3Crect x='360' y='116' width='120' height='8' rx='4' fill='%23eceef1' opacity='.35'/%3E%3C/svg%3E" alt="百味影像企划专题封面：暖橙圆形与桌案剪影组成的食物主题插画" width="640" height="360">
+      </article>
+      <article class="topic">
+        <div class="state">● 更新中 · 第 2 期</div>
+        <h3>一条街的十二时辰</h3>
+        <p style="font-size:.84rem;color:var(--muted)">以城市街道为坐标，记录从清晨到深夜的人与事，构成一份在地文化影像档案。</p>
+        <ul>
+          <li>早市六点：蒸汽里的问候</li>
+          <li>午后三点：修表铺的静默</li>
+          <li>夜里十一点：最后一班公交</li>
+        </ul>
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%2319232c'/%3E%3Cg fill='%23eceef1' opacity='.18'%3E%3Crect x='60' y='120' width='90' height='180'/%3E%3Crect x='170' y='90' width='70' height='210'/%3E%3Crect x='260' y='140' width='100' height='160'/%3E%3C/g%3E%3Crect x='380' y='60' width='200' height='240' fill='%23ff5a3c' opacity='.22'/%3E%3Cpath d='M60 300 L600 300' stroke='%23ffd166' stroke-width='4' opacity='.7'/%3E%3Ccircle cx='490' cy='120' r='38' fill='%23ffd166' opacity='.8'/%3E%3C/svg%3E" alt="一条街的十二时辰专题封面：蓝灰色高楼与暖黄街区灯光的城市剪影" width="640" height="360">
+      </article>
+      <article class="topic">
+        <div class="state">● 策划中 · 开放报名</div>
+        <h3>创作者的第一支片</h3>
+        <p style="font-size:.84rem;color:var(--muted)">面向新人创作者的扶持计划，提供选题指导、剪辑建议与官方推荐位。</p>
+        <ul>
+          <li>报名通道：本月 20 日截止</li>
+          <li>入选作品获得高清导出支持</li>
+          <li>优秀作品进入年度口碑榜</li>
+        </ul>
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%231a1e24'/%3E%3Crect x='90' y='80' width='220' height='140' rx='10' fill='%23ff5a3c' opacity='.55'/%3E%3Crect x='140' y='140' width='220' height='140' rx='10' fill='%23ffd166' opacity='.35'/%3E%3Cpath d='M420 240 L520 120 L560 240 Z' fill='%23eceef1' opacity='.2'/%3E%3Ccircle cx='520' cy='90' r='30' fill='%23ffd166' opacity='.7'/%3E%3C/svg%3E" alt="创作者的第一支片专题封面：叠加的取景框与三角构图示意插画" width="640" height="360">
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 创作者 -->
+<section class="sec" id="authors">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="tagline">Creators</span>
+        <h2>gv钙片汁源创作者矩阵：值得信赖的原创力量</h2>
+      </div>
+      <p>平台汇聚来自不同城市与行业的创作者，用真实、温暖的影像持续陪伴观众成长。</p>
+    </div>
+    <div class="authors">
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(140deg,#ff5a3c,#ffd166)">巷</div>
+        <div>
+          <h4>巷口拾光</h4>
+          <div class="field">擅长：日常记录 · 美食影像</div>
+          <p>在南方小城长大，习惯用镜头记录灶台与街巷。作品节奏舒缓，重视现场声与自然光，主张把生活拍得再慢一点。</p>
+          <div class="nums"><span>作品 128</span><span>粉丝 24.6 万</span></div>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(140deg,#6ea8fe,#a5d8ff)">光</div>
+        <div>
+          <h4>光与盐</h4>
+          <div class="field">擅长：教程干货 · 布光实操</div>
+          <p>从事商业摄影八年，转型做影像教学。擅长把复杂的技术拆成可执行的小步骤，课程风格干脆利落，适合零基础入门。</p>
+          <div class="nums"><span>作品 96</span><span>粉丝 18.2 万</span></div>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(140deg,#7bd8a1,#c3f2d4)">拾</div>
+        <div>
+          <h4>拾城</h4>
+          <div class="field">擅长：城市探索 · 声音采集</div>
+          <p>长期在城区行走，用录音笔和手持机采集城市声音。相信一座城市的性格藏在早市、天桥和公交车报站声里。</p>
+          <div class="nums"><span>作品 74</span><span>粉丝 15.8 万</span></div>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(140deg,#ffb3c1,#ffd6e0)">南</div>
+        <div>
+          <h4>南屿影像</h4>
+          <div class="field">擅长：经验分享 · 商业观察</div>
+          <p>在小城经营一家影像工作室，乐于公开报价、成本与团队管理细节，为同行提供可参考的真实经营样本。</p>
+          <div class="nums"><span>作品 63</span><span>粉丝 11.4 万</span></div>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(140deg,#c2a3ff,#e2d4ff)">慢</div>
+        <div>
+          <h4>慢剪工坊</h4>
+          <div class="field">擅长：创作幕后 · 剪辑思路</div>
+          <p>专注非线性剪辑研究，喜欢把完整工作流摊开讲。作品多以屏幕录制加口述呈现，强调取舍与节奏而非炫技。</p>
+          <div class="nums"><span>作品 88</span><span>粉丝 13.9 万</span></div>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(140deg,#f3c98b,#f7e1bb)">灯</div>
+        <div>
+          <h4>灯下客</h4>
+          <div class="field">擅长：人物访谈 · 情感故事</div>
+          <p>做过报纸记者，擅长用长时间的对谈换取松弛的讲述。拍摄时不急于提问，更愿意等待受访者自己打开话头。</p>
+          <div class="nums"><span>作品 57</span><span>粉丝 9.7 万</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 品牌解析 -->
+<section class="sec" id="analyze">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="tagline">Brand Insight</span>
+        <h2>关键词解析：gv钙片汁源为何值得持续关注</h2>
+      </div>
+      <p>作为一家坚持原创的视频品牌，我们把内容品质、创作者成长与社区氛围放在同一张桌上讨论。</p>
+    </div>
+    <div class="analyze">
+      <article>
+        <h3>内容定位：从日常出发的精品影像</h3>
+        <p>gv钙片汁源的内容出发点并不宏大，它更愿意从一张灶台、一条老街、一次家庭对话开始。平台将日常记录、经验分享与教程干货作为三条主干内容线，前者负责温度，后两者负责深度。我们要求每支作品都能回答一个具体问题：这道菜为什么要这样处理？这条街的声音有什么不同？这次拍摄的决策依据是什么？正是这种具体性，让精品内容不流于口号。</p>
+        <p>在编排上，平台把重点篇幅留给真实细节而非华丽转场。创作者上传作品后，编辑团队会围绕画面稳定性、现场声完整度与叙事清晰度给出反馈，帮助作品从「能看」走向「耐看」。这也是官网持续强调专业与品质的原因。</p>
+      </article>
+      <article>
+        <h3>创作者生态：让新人也有被看见的机会</h3>
+        <p>平台的创作者成长计划按季度推进，新人投稿会先经过选题沟通，再进入拍摄与剪辑支持环节。我们不承诺一稿成名，但会给出可执行的改进建议，包括镜头补拍清单、配乐替换方向与封面信息层级。对于持续输出的创作者，平台提供官方推荐位与专题联动机会，让优质内容获得更长的曝光周期。</p>
+        <p>与此同时，社区运营团队会定期整理创作者问答，把高频问题沉淀为公开文档。这种持续运营的方式，让内容生态不是一次活动，而是一套可以长期依赖的协作机制。对观众而言，这意味着打开官网总能看到新的、有诚意的作品。</p>
+      </article>
+      <article>
+        <h3>品牌价值：口碑来自一次次兑现</h3>
+        <p>一个视频品牌的影响力，最终来自它是否稳定兑现承诺。gv钙片汁源坚持正版授权与高清输出，明确标注作品来源与创作者信息；对涉及商业合作的视频，平台会以醒目标识区分官方发布与创作者个人作品。这些看起来琐碎的规则，构成了用户首选的信任基础。</p>
+        <p>我们也把社会责任放进日常运营：为公益主题影像提供免费传播位，为在地文化记录提供拍摄协调支持。品牌故事不必写得很大，把每次承诺做扎实，口碑自然会积累。这正是平台持续深耕垂直领域的底气。</p>
+      </article>
+      <article>
+        <h3>观看体验：为真实留出呼吸的空间</h3>
+        <p>平台在播放页减少了弹窗与贴片，尽可能让观众把注意力交回画面。视频条目统一提供摘要、标签、作者与数据信息，方便快速判断是否值得点开。对于长片，我们会提供分段章节与关键画面笔记；对于短片，则保留完整现场声，不做过度的音乐铺满。</p>
+        <p>这些设计选择背后是一种朴素的判断：观众愿意为真实付出时间，但不愿意被打扰。gv钙片汁源希望成为一个可以安静看完一支片子的地方，让内容本身成为最大的吸引力。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 榜单 + 评论 -->
+<section class="sec" id="community">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="tagline">Rank &amp; Reviews</span>
+        <h2>口碑与榜单：社区里的真实反馈</h2>
+      </div>
+      <p>数据每周更新，评论来自真实观众与创作者，我们保留不同长度的表达。</p>
+    </div>
+
+    <div class="rank-grid" style="margin-bottom:2rem">
+      <div class="rank-card">
+        <h3>本周热度榜</h3>
+        <ol>
+          <li>一碗钙片汁源的清晨<span>12.8 万</span></li>
+          <li>把镜头对准灶台<span>9.4 万</span></li>
+          <li>一条街的十二种声音<span>7.6 万</span></li>
+          <li>县城工作室第三年复盘<span>6.2 万</span></li>
+        </ol>
+      </div>
+      <div class="rank-card">
+        <h3>新人榜</h3>
+        <ol>
+          <li>青苔记录<span>新增 3 支</span></li>
+          <li>半窗光影<span>新增 2 支</span></li>
+          <li>北岸小院<span>新增 2 支</span></li>
+          <li>木言影像<span>新增 1 支</span></li>
+        </ol>
+      </div>
+      <div class="rank-card">
+        <h3>口碑榜</h3>
+        <ol>
+          <li>旧相册里的家<span>9.6 分</span></li>
+          <li>百味影像企划<span>9.4 分</span></li>
+          <li>剪辑台上的取舍<span>9.2 分</span></li>
+          <li>晨间备料六小时<span>9.1 分</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="comments">
+      <div class="comment">
+        <p>“本来只是想找点下饭视频，结果一口气看完了整期专题。画面干净，解说也不吵，很久没有这么放松地看完一支片子了。”</p>
+        <div class="who"><b>@晚风与旧书</b> · 观众</div>
+      </div>
+      <div class="comment">
+        <p>“布光那期真的救了我。之前一直不知道窗口光和补光灯怎么配，照着视频里的三步走，出片率明显高了。”</p>
+        <div class="who"><b>@小周拍片</b> · 新人创作者</div>
+      </div>
+      <div class="comment">
+        <p>“县城工作室复盘那段太真实，连报价和返工都写出来了。这种愿意公开细节的内容，在别的平台不太容易看到。”</p>
+        <div class="who"><b>@海盐影像</b> · 从业者</div>
+      </div>
+      <div class="comment">
+        <p>“声音采集那支我存了，晚上关灯戴耳机看，像真的在那条街上走了一圈。”</p>
+        <div class="who"><b>@三点半</b> · 观众</div>
+      </div>
+      <div class="comment">
+        <p>“投稿流程比想象中顺，编辑给的修改意见很具体，不是那种敷衍的‘再改改’，第二次提交就过了。”</p>
+        <div class="who"><b>@木言影像</b> · 创作者</div>
+      </div>
+      <div class="comment">
+        <p>“希望官方多出点剪辑节奏类的长片，四分钟还是有点短，很多决策过程想看完整版。”</p>
+        <div class="who"><b>@剪到凌晨</b> · 观众</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 动态 + 合作 + 灵感 -->
+<section class="sec" id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="tagline">Updates &amp; Partners</span>
+        <h2>企业动态与合作伙伴</h2>
+      </div>
+      <p>官方发布节奏、合作生态与创作灵感，一并汇总在这一板块。</p>
+    </div>
+    <div class="split">
+      <div>
+        <h3>企业动态</h3>
+        <ul class="timeline">
+          <li>
+            <time>2026.11.28</time>
+            <h4>百味影像企划第三期上线</h4>
+            <p>新增 18 支高清原创短片，覆盖家庭厨房、街边小摊与深夜食堂三类场景。</p>
+          </li>
+          <li>
+            <time>2026.11.20</time>
+            <h4>创作者扶持计划开启报名</h4>
+            <p>面向新人开放 100 个名额，提供选题指导、剪辑建议与官方推荐位。</p>
+          </li>
+          <li>
+            <time>2026.11.09</time>
+            <h4>播放页章节功能上线</h4>
+            <p>长片支持分段章节与关键画面笔记，观看体验更清晰。</p>
+          </li>
+          <li>
+            <time>2026.10.30</time>
+            <h4>年度口碑榜评选启动</h4>
+            <p>综合观众评分、收藏与完播数据，投票通道持续开放至 12 月底。</p>
+          </li>
+        </ul>
+        <h3 style="margin-top:1.6rem">创作灵感</h3>
+        <div class="inspire" style="grid-template-columns:1fr">
+          <div>
+            <h4>选题建议｜把「第一次」拍下来</h4>
+            <p>第一次做某道菜、第一次独自远行、第一次拿起相机。真实的笨拙比熟练更打动人。</p>
+          </div>
+          <div>
+            <h4>标题建议｜具体优于夸张</h4>
+            <p>用时间、地点或数量替代形容词，例如「凌晨四点的面案」比「超治愈美食」更容易被记住。</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3>合作品牌与伙伴</h3>
+        <div class="partners">
+          <div class="partner"><i style="background:#ff5a3c">山</i>山行摄影器材</div>
+          <div class="partner"><i style="background:#ffd166">街</i>街角咖啡实验室</div>
+          <div class="partner"><i style="background:#6ea8fe">云</i>云栖剪辑软件</div>
+          <div class="partner"><i style="background:#7bd8a1">慢</i>慢城书店计划</div>
+          <div class="partner"><i style="background:#c2a3ff">光</i>光影公益影像基金</div>
+          <div class="partner"><i style="background:#ffb3c1">青</i>青苔文创市集</div>
+        </div>
+        <h3 style="margin-top:1.6rem" id="faq">常见问题</h3>
+        <details class="faq">
+          <summary>如何向 gv钙片汁源投稿？</summary>
+          <p>点击页面中的「我要投稿」按钮，填写作品标题、简介与联系方式。编辑团队会在五个工作日内回复，并给出可执行的修改建议。</p>
+        </details>
+        <details class="faq">
+          <summary>平台对视频画质有什么要求？</summary>
+          <p>建议提交 1080P 及以上素材，画面稳定、现场声完整。平台会统一进行高清转码，并标注原创与版权信息。</p>
+        </details>
+        <details class="faq">
+          <summary>新手创作者可以获得哪些支持？</summary>
+          <p>包括选题沟通、镜头补拍清单、配乐替换建议与封面信息层级优化，入选作品有机会获得官方推荐位。</p>
+        </details>
+        <details class="faq">
+          <summary>专题企划的参与方式是什么？</summary>
+          <p>每期专题开设前会在官网公告，创作者按主题提交作品即可参与，企业合作可通过联系邮箱沟通。</p>
+        </details>
+        <details class="faq">
+          <summary>评论与评分如何计算？</summary>
+          <p>口碑榜综合观众评分、收藏量与完播率，数据每周更新，异常刷量会被剔除。</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 联系投稿 -->
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="tagline">Submit &amp; Contact</span>
+        <h2>投稿与联系：与 gv钙片汁源一起创作</h2>
+      </div>
+      <p>无论是原创短片、专题合作还是内容建议，都欢迎与我们取得联系。</p>
+    </div>
+    <div class="split">
+      <div>
+        <h3>投稿入口</h3>
+        <p style="color:var(--muted);font-size:.9rem">请准备作品标题、80 字以内简介与可访问的素材链接。我们更看重真实表达与清晰叙事，而非设备规格。</p>
+        <button class="btn primary" data-open="submit">打开投稿表单</button>
+        <button class="btn ghost" data-open="feedback" style="margin-left:.6rem">意见反馈</button>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul style="list-style:none;padding:0;margin:0;display:grid;gap:.6rem;font-size:.88rem;color:var(--muted)">
+          <li>合作邮箱：hello@gv-calvideo.example</li>
+          <li>投稿邮箱：create@gv-calvideo.example</li>
+          <li>办公时间：周一至周五 10:00–19:00</li>
+          <li>内容社区：站内创作者中心持续开放</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="margin-bottom:.8rem"><span class="mark">▶</span><span>gv钙片汁源<small>GUAN VIDEO · 官方网站</small></span></div>
+        <p style="color:var(--muted);font-size:.84rem;max-width:38ch">gv钙片汁源官方网站，持续运营的原创高清视频品牌，致力于为创作者与企业搭建值得信赖的内容生态。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#videos">精品内容</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#community">榜单与口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#analyze">品牌解析</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">投稿与联系</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 gv钙片汁源 官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：示例备 2026000000 号 · 内容均为原创或经授权发布</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function(){ toast.classList.remove('on'); }, 2000);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var mnav = document.getElementById('mnav');
+  burger.addEventListener('click', function(){
+    var open = mnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ mnav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  /* 搜索反馈 */
+  var input = document.getElementById('searchInput');
+  var fb = document.getElementById('searchFb');
+  var pool = ['一碗钙片汁源的清晨','把镜头对准灶台','一条街的十二种声音','县城工作室第三年复盘','剪辑台上的取舍','百味影像企划','创作者的第一支片'];
+  input.addEventListener('input', function(){
+    var v = input.value.trim();
+    if(!v){ fb.classList.remove('on'); fb.textContent=''; return; }
+    var hit = pool.filter(function(x){ return x.indexOf(v) > -1; });
+    fb.classList.add('on');
+    fb.textContent = hit.length ? ('找到 ' + hit.length + ' 条相关：' + hit.join('、')) : '暂无匹配内容，试试「教程」「城市」或「专题」';
+  });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); showToast(input.value.trim() ? '已按关键词检索站内内容' : '请输入关键词'); }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search')) fb.classList.remove('on');
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('[data-like]');
+    if(like){
+      var n = like.querySelector('span');
+      var num = parseInt(n.textContent.replace(/,/g,''), 10) || 0;
+      if(like.classList.toggle('on')){ n.textContent = num + 1; showToast('已点赞，感谢支持'); }
+      else { n.textContent = num - 1; showToast('已取消点赞'); }
+      return;
+    }
+    var fav = e.target.closest('[data-fav]');
+    if(fav){
+      var on = fav.classList.toggle('on');
+      fav.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+      return;
+    }
+    var share = e.target.closest('[data-share]');
+    if(share){
+      var url = 'gv钙片汁源 · 一碗钙片汁源的清晨';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可分享给朋友'); }).catch(function(){ showToast('复制失败，请手动分享'); });
+      } else {
+        showToast('链接已准备好，可手动分享');
+      }
+      return;
+    }
+    var open = e.target.closest('[data-open]');
+    if(open){
+      openModal(open.getAttribute('data-open'));
+      return;
+    }
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var box = document.getElementById('modalBox');
+  function openModal(type){
+    if(type === 'submit'){
+      box.innerHTML = '<button class="close" data-close aria-label="关闭">×</button><h3>投稿给 gv钙片汁源</h3><p>填写基本信息后，编辑团队将在五个工作日内回复。</p>'+
+        '<label>作品标题</label><input type="text" placeholder="例如：凌晨四点的面案">'+
+        '<label>一句话简介</label><textarea placeholder="80 字以内，讲清楚这支片子记录了什麼"></textarea>'+
+        '<label>联系方式</label><input type="text" placeholder="邮箱或站内昵称">'+
+        '<div style="margin-top:1rem"><button class="btn primary" data-close>提交投稿</button></div>';
+    } else if(type === 'feedback'){
+      box.innerHTML = '<button class="close" data-close aria-label="关闭">×</button><h3>意见反馈</h3><p>你的建议会直接进入产品与内容团队的待办清单。</p>'+
+        '<label>反馈内容</label><textarea placeholder="例如：希望增加剪辑节奏类的长片"></textarea>'+
+        '<div style="margin-top:1rem"><button class="btn primary" data-close>提交反馈</button></div>';
+    }
+    mask.classList.add('on');
+  }
+  mask.addEventListener('click', function(e){
+    if(e.target === mask || e.target.closest('[data-close]')){
+      mask.classList.remove('on');
+      if(e.target.closest('[data-close]') && e.target.tagName === 'BUTTON' && !e.target.classList.contains('close')){
+        showToast('已收到，感谢你的支持');
+      }
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('on');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('on', window.scrollY > 520);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 数字滚动 */
+  var counters = [].slice.call(document.querySelectorAll('[data-count]'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting) return;
+        var el = en.target, target = parseInt(el.getAttribute('data-count'), 10) || 0, start = null;
+        function step(ts){
+          if(!start) start = ts;
+          var p = Math.min((ts - start) / 1100, 1);
+          el.textContent = Math.floor(target * p).toLocaleString('en-US');
+          if(p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+        io.unobserve(el);
+      });
+    }, { threshold: .4 });
+    counters.forEach(function(c){ io.observe(c); });
+  } else {
+    counters.forEach(function(c){ c.textContent = c.getAttribute('data-count'); });
+  }
+})();
+</script>
+</body>
+                  </html>
